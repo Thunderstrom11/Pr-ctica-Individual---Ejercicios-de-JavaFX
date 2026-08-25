@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="TOP_CENTER" prefHeight="640.0" prefWidth="560.0" spacing="12.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.ni.sesion3ej20.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <Label alignment="TOP_CENTER" text="Agenda de Actividades" textFill="#f25858">
+        <font>
+            <Font name="Britannic Bold" size="20.0" />
+        </font>
+    </Label>
+    <Label fx:id="lblMessage" text="Registre una actividad" wrapText="true" />
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <children>
+            <Label prefWidth="70.0" text="Título:" />
+            <TextField fx:id="txtTitle" prefWidth="360.0" />
+        </children>
+    </HBox>
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <children>
+            <Label prefWidth="70.0" text="Fecha:" />
+            <DatePicker fx:id="dpDate" prefWidth="160.0" />
+            <Label text="Hora:" />
+            <ComboBox fx:id="cmbHour" prefWidth="70.0" />
+            <Label text=":" />
+            <ComboBox fx:id="cmbMinute" prefWidth="70.0" />
+        </children>
+    </HBox>
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <children>
+            <Button fx:id="btnInsertData" mnemonicParsing="false" onAction="#onInsertDataClick" text="Agregar" />
+        </children>
+    </HBox>
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <children>
+            <Label prefWidth="70.0" text="Resumen:" />
+            <DatePicker fx:id="dpSummary" prefWidth="160.0" />
+            <Button fx:id="btnSummary" mnemonicParsing="false" onAction="#onSummaryClick" text="Ver día" />
+            <Button fx:id="btnUndo" mnemonicParsing="false" onAction="#onUndoClick" text="Deshacer" />
+        </children>
+    </HBox>
+    <Label fx:id="lblNext" text="Siguiente: ninguna" wrapText="true" />
+    <Label fx:id="lblCount" text="Pendientes del día: 0" />
+    <VBox fx:id="boxPending" spacing="8.0">
+        <children>
+            <Label text="(sin actividades pendientes)" />
+        </children>
+    </VBox>
+    <Label fx:id="lblHistory" text="Historial: (sin actividades completadas)" wrapText="true" />
+</VBox>

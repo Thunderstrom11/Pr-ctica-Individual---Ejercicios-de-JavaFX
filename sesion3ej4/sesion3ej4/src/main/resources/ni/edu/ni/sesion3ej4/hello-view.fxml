@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="440.0" prefWidth="380.0" spacing="14.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.ni.sesion3ej4.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <Label alignment="TOP_CENTER" text="Estadísticas de Notas" textFill="#f25858">
+        <font>
+            <Font name="Britannic Bold" size="20.0" />
+        </font>
+    </Label>
+    <Label fx:id="lblMessage" text="Ingrese la cantidad de estudiantes" wrapText="true" />
+    <HBox alignment="CENTER" prefWidth="340.0" spacing="20.0">
+        <children>
+            <TextField fx:id="txtInsertData" prefWidth="160.0" />
+            <Button fx:id="btnInsertData" mnemonicParsing="false" onAction="#onInsertDataClick" text="Ingresar" />
+        </children>
+    </HBox>
+    <Button fx:id="btnCalculate" disable="true" mnemonicParsing="false" onAction="#onCalculateClick" text="Calcular" />
+    <VBox spacing="8.0">
+        <children>
+            <Label fx:id="lblAverage" text="Promedio general:" />
+            <Label fx:id="lblHighest" text="Nota mayor:" />
+            <Label fx:id="lblLowest" text="Nota menor:" />
+            <Label fx:id="lblPassed" text="Aprobados:" />
+            <Label fx:id="lblFailed" text="Reprobados:" />
+        </children>
+    </VBox>
+</VBox>

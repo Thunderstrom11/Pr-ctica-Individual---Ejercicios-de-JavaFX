@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="430.0" prefWidth="400.0" spacing="14.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.ni.sesion3ej9.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <Label alignment="TOP_CENTER" text="Pila de Números" textFill="#f25858">
+        <font>
+            <Font name="Britannic Bold" size="20.0" />
+        </font>
+    </Label>
+    <Label fx:id="lblMessage" text="Ingrese un número para hacer push" wrapText="true" />
+    <HBox alignment="CENTER" spacing="16.0">
+        <children>
+            <TextField fx:id="txtInsertData" prefWidth="160.0" />
+            <Button fx:id="btnPush" mnemonicParsing="false" onAction="#onPushClick" text="Push" />
+        </children>
+    </HBox>
+    <HBox alignment="CENTER" spacing="10.0">
+        <children>
+            <Button fx:id="btnPop" mnemonicParsing="false" onAction="#onPopClick" text="Pop" />
+            <Button fx:id="btnPeek" mnemonicParsing="false" onAction="#onPeekClick" text="Peek" />
+            <Button fx:id="btnShow" mnemonicParsing="false" onAction="#onShowClick" text="Mostrar" />
+            <Button fx:id="btnEmpty" mnemonicParsing="false" onAction="#onEmptyClick" text="¿Vacía?" />
+        </children>
+    </HBox>
+    <VBox spacing="8.0">
+        <children>
+            <Label fx:id="lblResult" text="Tope:" />
+            <Label fx:id="lblStack" text="Pila: (pila vacía)" wrapText="true" />
+        </children>
+    </VBox>
+</VBox>

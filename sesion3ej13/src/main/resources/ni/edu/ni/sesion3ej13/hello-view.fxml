@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="420.0" prefWidth="420.0" spacing="14.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.ni.sesion3ej13.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <Label alignment="TOP_CENTER" text="Cola de Clientes" textFill="#f25858">
+        <font>
+            <Font name="Britannic Bold" size="20.0" />
+        </font>
+    </Label>
+    <Label fx:id="lblMessage" text="Ingrese el nombre del cliente" wrapText="true" />
+    <HBox alignment="CENTER" spacing="16.0">
+        <children>
+            <TextField fx:id="txtInsertData" prefWidth="200.0" />
+            <Button fx:id="btnInsertData" mnemonicParsing="false" onAction="#onInsertDataClick" text="Agregar" />
+        </children>
+    </HBox>
+    <HBox alignment="CENTER" spacing="12.0">
+        <children>
+            <Button fx:id="btnAttend" mnemonicParsing="false" onAction="#onAttendClick" text="Atender" />
+            <Button fx:id="btnNext" mnemonicParsing="false" onAction="#onNextClick" text="Mostrar siguiente" />
+        </children>
+    </HBox>
+    <VBox spacing="8.0">
+        <children>
+            <Label fx:id="lblCount" text="Cantidad: 0" />
+            <Label fx:id="lblNext" text="Siguiente: ninguno" />
+            <Label fx:id="lblResult" text="Cola: (sin clientes)" wrapText="true" />
+        </children>
+    </VBox>
+</VBox>
